@@ -1,7 +1,7 @@
 <div align="center">
   <h1 align="center">Hi 👋, I'm Md. Muhtasim Zarif</h1>
   <p align="center">
-    <strong>Full-Stack MERN & Cross-Platform Developer | Problem Solver (150+ Codeforces)</strong>
+    <strong>Full-Stack MERN & Cross-Platform Developer | Problem Solver (250+ Codeforces)</strong>
   </p>
 
   <p align="center">
